@@ -6,6 +6,8 @@
 
 A responsive full-stack fashion storefront with a refined dark aesthetic and an interactive shopping experience.
 
+<p><a href="https://avenor-ecommerce.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-AVENOR-D4AF37?style=for-the-badge&logo=vercel&logoColor=white&labelColor=111111" alt="Live Demo — AVENOR" /></a></p>
+
 <p><img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,express,git" alt="Tech stack" /></p>
 
 </div>
@@ -52,7 +54,9 @@ npm run build
 
 ## 🌐 Deployment
 
-The storefront can be deployed as a static Vite demo on Vercel. Import this existing repository in your Vercel dashboard; the included `vercel.json` configures the frontend build. The Express API is available for local development only in this deployment.
+**Live website:** [avenor-ecommerce.vercel.app](https://avenor-ecommerce.vercel.app/)
+
+The storefront is deployed as a static Vite demo on Vercel. Import this existing repository in your Vercel dashboard; the included `vercel.json` configures the frontend build. The Express API is available for local development only in this deployment.
 
 ## 📌 Project Status
 
