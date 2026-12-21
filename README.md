@@ -50,6 +50,10 @@ npm run lint
 npm run build
 ```
 
+## 🌐 Deployment
+
+The storefront can be deployed as a static Vite demo on Vercel. Import this existing repository in your Vercel dashboard; the included `vercel.json` configures the frontend build. The Express API is available for local development only in this deployment.
+
 ## 📌 Project Status
 
 Portfolio demonstration built with sample product data. Checkout is simulated, the contact form does not send messages, and the Express order store is in-memory. No real payments or fulfillment are implemented.
